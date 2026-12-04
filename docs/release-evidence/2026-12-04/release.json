@@ -5,10 +5,58 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "1ad660e9bc0947fdf15f3e4eb3b8112f538d8d2534446a56c93c950351269d39",
+    "manifest.json": "4aa44f167f78f08f372cc829f1f0f75c7154f86c1f7705a279418d445fac2cf3",
     "theme.css": "6828882e47dbbc745064ebb5d3b4f419f9d972290ef2b21acb0df2b109e09d3e"
   },
   "checked_at": "2026-12-04T17:26:36.622038+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "coffee-gold",
+    "sha": "845bd9e4942ea90db31705349f8d060fcc91e0c5",
+    "ref": "845bd9e4942ea90db31705349f8d060fcc91e0c5",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:36:12.950Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-coffee-gold/releases/tag/3.7.2",
+  "public_tag": "3.7.2",
+  "public_candidate_commit": "845bd9e4942ea90db31705349f8d060fcc91e0c5",
+  "github_published_at": "2026-12-04T17:39:33Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "4aa44f167f78f08f372cc829f1f0f75c7154f86c1f7705a279418d445fac2cf3",
+    "theme.css": "6828882e47dbbc745064ebb5d3b4f419f9d972290ef2b21acb0df2b109e09d3e"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:39:40.860758+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/coffee-gold",
+    "version": "3.7.2",
+    "observed_at": "2026-12-04T17:54:12.496Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:17.358Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "coffee-gold",
+    "version": "3.7.2",
+    "sha": "845bd9e4942ea90db31705349f8d060fcc91e0c5",
+    "status": "Completed",
+    "currentVersion": "3.7.2",
+    "observedAt": "2026-12-04T17:47:52.097Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/coffee-gold",
+  "community_publication_confirmed": true
 }
