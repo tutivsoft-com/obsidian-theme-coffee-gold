@@ -1,0 +1,10 @@
+test_accent_button_keyboard_focus_contrasts_with_its_fill (test_theme.ThemeTests.test_accent_button_keyboard_focus_contrasts_with_its_fill) ... ok
+test_light_unresolved_links_are_readable_and_distinct (test_theme.ThemeTests.test_light_unresolved_links_are_readable_and_distinct) ... ok
+test_links_have_distinct_readable_hover_colors_in_both_modes (test_theme.ThemeTests.test_links_have_distinct_readable_hover_colors_in_both_modes) ... ok
+test_mobile_editor_retains_padding_inside_the_focus_outline (test_theme.ThemeTests.test_mobile_editor_retains_padding_inside_the_focus_outline) ... ok
+test_source_version_and_preview_paths (test_theme.ThemeTests.test_source_version_and_preview_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.038s
+
+OK

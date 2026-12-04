@@ -8,6 +8,7 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SOURCE_ROOT = ROOT / "next-release"
 MODES = ("body.theme-light", "body.theme-dark")
 
 
@@ -50,7 +51,7 @@ def luminance(color):
 class ThemeTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.stylesheet = (ROOT / "theme.css").read_text(encoding="utf-8")
+        cls.stylesheet = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
         cls.rules = read_rules(cls.stylesheet)
 
     def assert_contrast(self, first, second, minimum):
@@ -101,7 +102,7 @@ class ThemeTests(unittest.TestCase):
         self.assertEqual(self.rules[selector]["padding-inline"], "8px")
 
     def test_source_version_and_preview_paths(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         for field in ("name", "author", "minAppVersion", "version"):
             self.assertTrue(manifest[field])
         version = manifest["version"]
