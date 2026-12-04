@@ -1,0 +1,14 @@
+{
+  "name": "Coffee Gold",
+  "version": "3.7.2",
+  "repository": "tutivsoft-com/obsidian-theme-coffee-gold",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "1ad660e9bc0947fdf15f3e4eb3b8112f538d8d2534446a56c93c950351269d39",
+    "theme.css": "6828882e47dbbc745064ebb5d3b4f419f9d972290ef2b21acb0df2b109e09d3e"
+  },
+  "checked_at": "2026-12-04T17:26:36.622038+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
