@@ -19,12 +19,14 @@ Version 3.7.2 was tested in Obsidian 1.15.1 on Windows. See the [desktop verific
 
 ## Check the source
 
-With Python 3.10 or later installed, run the stylesheet and contrast tests from the repository root.
+With Python 3.10 or later installed, run the next-source stylesheet and contrast tests from the repository root.
 
 ~~~sh
 python -m pip install tinycss2==1.5.1 cssselect2==0.9.0
 python -B -m unittest discover -s tests
 ~~~
+
+For both versions, see the [offline browser checks and screenshots](docs/qa/2026-12-17/README.md).
 
 See the [original design plan](PLAN.md). [MIT license](LICENSE).
 
