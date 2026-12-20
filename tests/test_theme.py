@@ -59,6 +59,16 @@ class ThemeTests(unittest.TestCase):
         ratio = (light + 0.05) / (dark + 0.05)
         self.assertGreaterEqual(ratio, minimum, f"{first} on {second}: {ratio:.2f}:1")
 
+    def test_icon_contrast_in_published_and_next_release_themes(self):
+        for source in (ROOT, SOURCE_ROOT):
+            rules = read_rules((source / "theme.css").read_text(encoding="utf-8"))
+            for mode in MODES:
+                palette = rules[mode]
+                icon = resolve_color(palette["--icon-color"], palette)
+                for surface in ("--background-primary", "--background-secondary"):
+                    with self.subTest(source=source.name, mode=mode, surface=surface):
+                        self.assert_contrast(icon, resolve_color(palette[surface], palette), 3)
+
     def test_links_have_distinct_readable_hover_colors_in_both_modes(self):
         for mode in MODES:
             palette = self.rules[mode]
